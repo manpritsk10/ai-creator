@@ -1,7 +1,7 @@
-# Kalsify Creator
+# Mindful Creator
 
 **Editorial planning, scripts, publishing and audience learning**  
-By Manprit Kalsi · Kalsify
+By Manprit Kalsi · Mindful
 
 One [Creator skill](.claude/skills/creator/SKILL.md) with 8 workflows for Claude Code and Codex. Start with a short brief or choose a workflow below.
 
@@ -67,4 +67,4 @@ git push -u origin HEAD
 
 Open a pull request with the fictional input, expected result and what changed.
 
-[Explore Kalsify Design](https://github.com/manpritsk10/ai-ux-design) · [Explore Kalsify Marketing](https://github.com/manpritsk10/ai-marketing)
+[Explore Mindful Design](https://github.com/manpritsk10/ai-ux-design) · [Explore Mindful Marketing](https://github.com/manpritsk10/ai-marketing)
